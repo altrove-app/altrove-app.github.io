@@ -1,0 +1,10 @@
+Copyright (c) 2026 il titolare di Altrove (GitHub: Maeco96). Tutti i diritti riservati.
+All rights reserved.
+
+Questo repository contiene il codice proprietario del sito Altrove. Il fatto che il codice
+sia leggibile pubblicamente NON concede alcuna licenza: e' vietato copiarlo, modificarlo,
+ridistribuirlo, pubblicarlo altrove o riusarlo, in tutto o in parte, anche per creare un
+servizio simile, senza il permesso scritto del titolare.
+
+Fanno eccezione le librerie di terze parti nella cartella lib/, che restano sotto le
+rispettive licenze indicate in lib/LEGGIMI.txt.
