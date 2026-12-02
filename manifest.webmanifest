@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "Altrove",
+  "short_name": "Altrove",
+  "description": "I tuoi viaggi, altrove.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c2029",
+  "theme_color": "#14313f",
+  "categories": ["travel"],
+  "icons": [
+    {"src": "icone/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icone/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icone/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icone/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
