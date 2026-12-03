@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.altrove.app",
+    "sha256_cert_fingerprints": ["D0:6B:A7:AF:4C:22:45:E4:5D:D1:C8:EC:91:6D:FA:46:18:9E:CB:28:74:36:C1:D9:A3:AF:D8:A8:36:E8:AB:5D"]
+  }
+}]
